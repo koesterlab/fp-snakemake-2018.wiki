@@ -1,0 +1,29 @@
+In der Bioinformatik, aber auch in vielen anderen Wissenschaftszweigen spielt
+heutzutage die Analyse von großen Datenmengen eine wichtige Rolle.
+Um reproduzierbare und verlässliche Ergebnisse zu erhalten müssen drei Dimensionen
+beachtet werden.
+Erstens bedarf es einer formalen Beschreibung einer Datenanalyse, welche
+automatisiert ausführbar sein muss und dokumentiert aus welchen Schritten die
+Analyse besteht und welche Parameter verwendet wurden.
+Zweitens muss eine Datenanalyse skalierbar sein, dass heißt sie muss ohne Modifikation
+gegebene Resourcen in unterschiedlichen Umgebungen (Workstation, Server,
+Cluster, Grid, Cloud) effizient Nutzen können.
+Drittens muss sie portierbar sein, dass heißt sie muss ohne großen Aufwand
+auf einem neuen, nicht speziell vorbereiteten System lauffähig sein.
+
+Mit [Snakemake](https://snakemake.readthedocs.io) steht ein sehr erfolgreiches
+System zur Verfügung welches alle drei oben genannten Anforderungen umsetzt.
+Ziel des Fachprojekts ist, in Kleingruppen mit Hilfe von Snakemake Referenzimplementierungen
+für typische Datenanalysen aus der Bioinformatik zu erstellen.
+Dabei werden zusätzlich zu zentralen Datenanalyse-Paradigmen allgemeine
+Fähigkeiten aus den Bereichen Linux-Kommandozeile, Python, R und Visualisierung
+erlernt. Außerdem werden zentrale Themen der Bioinformatik aufgegriffen
+und vertieft.
+
+# Plan
+Das Fachprojekt ist in vier Phasen gegliedert.
+
+1. **Erlernen von Snakemake**: Die Teilnehmer lernen den Umgang mit Snakemake Anhand von praktischen Übungen.
+2. **Erarbeiten von relevanten Themen**: Die Teilnehmer erarbeiten relevante Themen in Kleingruppen und stellen sich diese gegenseitig vor.
+3. **Implementierung eines Bioinformatik-Workflows**: Die Teilnehmer implementieren eine Bioinformatik-Datenanalyse mit Hilfe von Snakemake.
+
