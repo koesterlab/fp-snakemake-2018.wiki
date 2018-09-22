@@ -1,3 +1,5 @@
+# Fachprojekt Reproduzierbare Datenanalyse mit Snakemake am Beispiel der Bioinformatik
+
 In der Bioinformatik, aber auch in vielen anderen Wissenschaftszweigen spielt
 heutzutage die Analyse von großen Datenmengen eine wichtige Rolle.
 Um reproduzierbare und verlässliche Ergebnisse zu erhalten müssen drei Dimensionen
