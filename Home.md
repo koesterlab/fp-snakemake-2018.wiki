@@ -29,7 +29,7 @@ Das Fachprojekt ist in vier Phasen gegliedert.
 **Erlernen von Snakemake**: Die Teilnehmer lernen den Umgang mit Snakemake Anhand von praktischen Übungen.
 
 ## Phase 2
-[**Erarbeiten von relevanten Themen**](phase2): Die Teilnehmer erarbeiten relevante Themen in Kleingruppen und stellen sich diese gegenseitig vor.
+[**Erarbeiten von relevanten Themen**](Phase 2): Die Teilnehmer erarbeiten relevante Themen in Kleingruppen und stellen sich diese gegenseitig vor.
 
 ## Phase 3
 
