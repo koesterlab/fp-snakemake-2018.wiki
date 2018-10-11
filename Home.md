@@ -29,21 +29,9 @@ Das Fachprojekt ist in vier Phasen gegliedert.
 **Erlernen von Snakemake**: Die Teilnehmer lernen den Umgang mit Snakemake Anhand von praktischen Übungen.
 
 ## Phase 2
-**Erarbeiten von relevanten Themen**: Die Teilnehmer erarbeiten relevante Themen in Kleingruppen und stellen sich diese gegenseitig vor.
+[**Erarbeiten von relevanten Themen**](phase2): Die Teilnehmer erarbeiten relevante Themen in Kleingruppen und stellen sich diese gegenseitig vor.
 
 ## Phase 3
 
 **Implementierung eines Bioinformatik-Workflows**: Die Teilnehmer implementieren eine Bioinformatik-Datenanalyse mit Hilfe von Snakemake.
-
-# Details
-
-## Phase 2:
-
-Vortragsthema | Material | Gruppe
-------------- | -------- | ------
-Python, Pandas, Matplotlib, Seaborn | [1](https://python.org), [2](https://pandas.pydata.org), [3](https://matplotlib.org), [4](https://seaborn.pydata.org) |
-R, ggplot2, dplyr | [1](http://r-project.org/), [2](https://ggplot2.tidyverse.org/), [3](https://dplyr.tidyverse.org) |
-Git, Github, Travis CI | [1](https://github.com), [2](https://travis-ci.org) |
-Transkriptquantifizierung mit Kallisto (Methodik und Nutzung)      | [1](https://www.nature.com/articles/nbt.3519) | 
-Differentielle Expressionsanalyse mit Sleuth (Methodik und Nutzung) | [1](https://www.nature.com/articles/nmeth.4324), [2](https://en.wikipedia.org/wiki/Likelihood-ratio_test) |
 
