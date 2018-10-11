@@ -1,4 +1,4 @@
-Die Vorträge werden in 2er- order 3er-Gruppen gehalten. Pro Vortag sind 45min inklusive Fragen vorgesehen.
+Die Vorträge werden in 2er- order 3er-Gruppen gehalten. Pro Vortag sind 40min inklusive Fragen vorgesehen.
 
 Vortragsthema | Material | Gruppe
 ------------- | -------- | ------
