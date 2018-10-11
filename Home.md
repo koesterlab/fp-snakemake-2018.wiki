@@ -25,7 +25,22 @@ und vertieft.
 # Plan
 Das Fachprojekt ist in vier Phasen gegliedert.
 
-1. **Erlernen von Snakemake**: Die Teilnehmer lernen den Umgang mit Snakemake Anhand von praktischen Übungen.
-2. **Erarbeiten von relevanten Themen**: Die Teilnehmer erarbeiten relevante Themen in Kleingruppen und stellen sich diese gegenseitig vor.
-3. **Implementierung eines Bioinformatik-Workflows**: Die Teilnehmer implementieren eine Bioinformatik-Datenanalyse mit Hilfe von Snakemake.
+## Phase 1
+**Erlernen von Snakemake**: Die Teilnehmer lernen den Umgang mit Snakemake Anhand von praktischen Übungen.
+
+## Phase 2
+**Erarbeiten von relevanten Themen**: Die Teilnehmer erarbeiten relevante Themen in Kleingruppen und stellen sich diese gegenseitig vor.
+
+## Phase 3
+
+**Implementierung eines Bioinformatik-Workflows**: Die Teilnehmer implementieren eine Bioinformatik-Datenanalyse mit Hilfe von Snakemake.
+
+# Details
+
+## Phase 2:
+
+Vortragsthema | Material | Gruppe
+------------- | -------- | ------
+Transkriptquantifizierung mit Kallisto      | [1](https://www.nature.com/articles/nbt.3519) | 
+
 
