@@ -41,10 +41,9 @@ Das Fachprojekt ist in vier Phasen gegliedert.
 | ------ | ----- |
 | 11.10.18 | Einführung, Snakemake-Tutorial |
 | 25.10.18 | Snakemake-Tutorial |
-| 1.11.18 | Vorbereitung der Vorträge |
 | 8.11.18 | Vorbereitung der Vorträge |
-| 15.11.18 | Vorträge (je 40min inkl. Fragen) |
-| 22.11.18 | Implementierung der Datenanalyse |
+| 15.11.18 | Vorbereitung der Vorträge |
+| 22.11.18 | Vorträge (je 40min inkl. Fragen) |
 | 29.11.18 | Implementierung der Datenanalyse |
 | 06.12.18 | Implementierung der Datenanalyse |
 | 13.12.18 | Implementierung der Datenanalyse |
