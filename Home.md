@@ -37,6 +37,8 @@ Das Fachprojekt ist in vier Phasen gegliedert.
 
 ## Termine
 
+| Termin | Thema |
+| ------ | ----- |
 | 11.10.18 | Einführung, Snakemake-Tutorial |
 | 25.10.18 | Snakemake-Tutorial |
 | 1.11.18 | Vorbereitung der Vorträge |
