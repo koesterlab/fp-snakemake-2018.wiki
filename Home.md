@@ -35,3 +35,21 @@ Das Fachprojekt ist in vier Phasen gegliedert.
 
 **Implementierung eines Bioinformatik-Workflows**: Die Teilnehmer implementieren eine Bioinformatik-Datenanalyse mit Hilfe von Snakemake.
 
+## Termine
+
+| 11.10.18 | Einführung, Snakemake-Tutorial |
+| 25.10.18 | Snakemake-Tutorial |
+| 1.11.18 | Vorbereitung der Vorträge |
+| 8.11.18 | Vorbereitung der Vorträge |
+| 15.11.18 | Vorträge (je 40min inkl. Fragen) |
+| 22.11.18 | Implementierung der Datenanalyse |
+| 29.11.18 | Implementierung der Datenanalyse |
+| 06.12.18 | Implementierung der Datenanalyse |
+| 13.12.18 | Implementierung der Datenanalyse |
+| 20.12.18 | Implementierung der Datenanalyse |
+| 10.01.19 | Implementierung der Datenanalyse |
+| 17.01.19 | Implementierung der Datenanalyse |
+| 24.01.19 | Vorbereitung der Abschlusspräsentationen |
+| 31.01.19 | Abschlusspräsentationen |
+
+
