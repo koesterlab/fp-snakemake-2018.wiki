@@ -4,6 +4,6 @@ Vortragsthema | Material | Gruppe
 ------------- | -------- | ------
 Python, Pandas, Matplotlib, Seaborn | [1](https://python.org), [2](https://pandas.pydata.org), [3](https://matplotlib.org), [4](https://seaborn.pydata.org) | Tobias, Hatim, Jin |
 R, ggplot2, dplyr | [1](http://r-project.org/), [2](https://ggplot2.tidyverse.org/), [3](https://dplyr.tidyverse.org) | Sophie, Timo |
-Git, Github, Travis CI | [1](https://github.com), [2](https://travis-ci.org) | Lebatt, Joel |
+Git, Github, Travis CI | [1](https://github.com), [2](https://travis-ci.org) | Lebatt, Joel, Ludmila |
 Transkriptquantifizierung mit Kallisto (Methodik und Nutzung)      | [1](https://www.nature.com/articles/nbt.3519) | Jana, Ole, Matthias |
 Differentielle Expressionsanalyse mit Sleuth (Methodik und Nutzung) | [1](https://www.nature.com/articles/nmeth.4324), [2](https://en.wikipedia.org/wiki/Likelihood-ratio_test) | Antonie, Charlotte, Dennis |
