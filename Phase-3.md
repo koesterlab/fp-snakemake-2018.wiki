@@ -13,7 +13,7 @@ In Phase 3 soll ein Snakemake-Workflow implementiert werden, der einen gegebenen
 8. Gene Ontology und Pathway enrichment analysis [[GAGE](https://bioconductor.org/packages/release/bioc/html/gage.html)].
 9. Fusion gene detection [[Pizzly](https://github.com/pmelsted/pizzly)].
 
-Die obige Liste kann je nach Fortschritt der Gruppen noch erweitert werden.
+Die Liste kann je nach Fortschritt der Gruppen noch erweitert werden.
 
 # Bemerkungen
 
