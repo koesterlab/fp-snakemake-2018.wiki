@@ -6,6 +6,7 @@ In Phase 3 soll ein Snakemake-Workflow implementiert werden, der einen gegebenen
 2. Transkriptexpressionen quantifizieren mit Kallisto.
 3. Differentielle Expressionsanalyse mit Sleuth.
 4. Ausgabe der differentiellen Expressionsanalyse als Tabelle.
+5. Volcano-Plot von q-values vs. beta-values.
 5. Principal Component Analysis (PCA) der Samples über den Transkriptexpressionen [[scikit-learn](https://scikit-learn.org/stable/)).
 6. t-SNE-Analysis der Samples über den Transcriptexpressionen [[scikit-learn](https://scikit-learn.org/stable/)).
 7. Unsupervised clustering und Darstellung als Heatmap [[ComplexHeatmap](https://bioconductor.org/packages/release/bioc/html/ComplexHeatmap.html)]. Darstellung von Informationen über Samples und Transcripte/Gene als Heatmap-Annotationen (separate, farbkodierte Spalten oder Zeilen).
@@ -19,6 +20,7 @@ In Phase 3 soll ein Snakemake-Workflow implementiert werden, der einen gegebenen
 * Sofern Skriptsprachen wie R oder Python verwendet werden, soll die Regel auf ein Skript verweisen (mit Hilfe der [script-directive](https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#external-scripts)).
 * Jede Regel soll auf ein [Conda-Environment verweisen](https://snakemake.readthedocs.io/en/stable/snakefiles/deployment.html#integrated-package-management) welches die benötigte Software definiert.
 * Der Aufbau des Workflows sollte sich nach der [Best-Practice-Struktur](https://snakemake.readthedocs.io/en/stable/snakefiles/deployment.html#distribution-and-reproducibility) richten.
+* Zur Erinnerung: Sleuth berechnet Effektgrößen (beta-values), die die Stärke einer differentiellen Expression beschreiben, sowie einen p-Wert (p-value) der beschreibt ob der Effekt signifikant ist. Da dies für sehr viele Transkripte passiert, müssen die p-values für multiples Testen korrigiert werden. Das Resultat sind sogenannte q-values, die beschreiben wie sicher man sein kann, dass das der Effekt keine falsche Beobachtung ist.
 
 # Testdaten
 
