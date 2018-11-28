@@ -33,7 +33,7 @@ Das Fachprojekt ist in vier Phasen gegliedert.
 
 ## Phase 3
 
-**Implementierung eines Bioinformatik-Workflows**: Die Teilnehmer implementieren eine Bioinformatik-Datenanalyse mit Hilfe von Snakemake.
+[**Implementierung eines Bioinformatik-Workflows**](Phase-3): Die Teilnehmer implementieren eine Bioinformatik-Datenanalyse mit Hilfe von Snakemake.
 
 ## Termine
 
