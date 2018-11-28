@@ -15,6 +15,7 @@ In Phase 3 soll ein Snakemake-Workflow implementiert werden, der einen gegebenen
 
 # Bemerkungen
 
+* Einige Schritte laufen für jedes Sample, einige über alle Samples. Macht euch dies für jeden Schritt im vorhinein klar.
 * In eckigen Klammern finden sich Vorschläge für Pakete die benutzt werden können um die Schritte zu implementieren.
 * Bis auf 1. sollte jeder Schritt in Form von (mind.) einer Snakemake-Regel implementiert werden.
 * Sofern Skriptsprachen wie R oder Python verwendet werden, soll die Regel auf ein Skript verweisen (mit Hilfe der [script-directive](https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#external-scripts)).
