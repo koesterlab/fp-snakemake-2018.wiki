@@ -7,8 +7,8 @@ In Phase 3 soll ein Snakemake-Workflow implementiert werden, der einen gegebenen
 3. Differentielle Expressionsanalyse mit Sleuth.
 4. Ausgabe der differentiellen Expressionsanalyse als Tabelle.
 5. Volcano-Plot von q-values vs. beta-values.
-5. Principal Component Analysis (PCA) der Samples über den Transkriptexpressionen [[scikit-learn](https://scikit-learn.org/stable/)).
-6. t-SNE-Analysis der Samples über den Transcriptexpressionen [[scikit-learn](https://scikit-learn.org/stable/)).
+5. Principal Component Analysis (PCA) der Samples über den Transkriptexpressionen [[scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html)).
+6. t-SNE-Analysis der Samples über den Transcriptexpressionen [[scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.manifold.TSNE.html)].
 7. Unsupervised clustering und Darstellung als Heatmap [[ComplexHeatmap](https://bioconductor.org/packages/release/bioc/html/ComplexHeatmap.html)]. Darstellung von Informationen über Samples und Transcripte/Gene als Heatmap-Annotationen (separate, farbkodierte Spalten oder Zeilen).
 8. Gene Ontology und Pathway enrichment analysis [[GAGE](https://bioconductor.org/packages/release/bioc/html/gage.html)].
 9. Fusion gene detection [[Pizzly](https://github.com/pmelsted/pizzly)).
