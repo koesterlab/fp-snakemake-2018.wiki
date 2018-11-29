@@ -3,11 +3,11 @@ In Phase 3 soll ein Snakemake-Workflow implementiert werden, der einen gegebenen
 # Milestones
 Die Liste kann je nach Fortschritt der Gruppen noch erweitert werden.
 
-## 1. Einlesen von Sample-Informationen mit Pandas.
+## Einlesen von Sample-Informationen mit Pandas.
 
 Der sample-sheet hat eine Zeile pro Sample, mit den Spalten name, fq1, fq2. Alle weiteren Spalten beschreiben Variablen für die Differentielle Expressionsanalyse.
 
-## 2. Transkriptexpressionen quantifizieren mit Kallisto.
+## Transkriptexpressionen quantifizieren mit Kallisto.
 
 Um kKmpatibilität mit Sleuth herzustellen, sollte folgendes Environment verwendet werden:
 ```
@@ -19,7 +19,7 @@ dependencies:
   - hdf5 =1.8.17
 ```
 
-## 3. Differentielle Expressionsanalyse mit Sleuth.
+## Differentielle Expressionsanalyse mit Sleuth.
 
 Um Kompatibilität mit Kallisto herzustellen, sollte folgendes Environment verwendet werden:
 ```
@@ -31,7 +31,7 @@ dependencies:
   - bioconductor-rhdf5lib =1.2.1
 ```
 
-## 4. Boxenplots der (normalisierten) Counts aller Samples
+## Boxenplots der (normalisierten) Counts aller Samples
 
 ### Tool
 [Seaborn](https://seaborn.pydata.org/generated/seaborn.boxenplot.html#seaborn.boxenplot)
@@ -39,7 +39,7 @@ dependencies:
 ### Beispiel
 ![](http://genomicsclass.github.io/book/pages/figure/normalization-unnamed-chunk-13.png)
 
-## 4. p-value Histogramm
+## p-value Histogramm
 
 ### Tool
 [Seaborn](https://seaborn.pydata.org/generated/seaborn.distplot.html#seaborn.distplot)
@@ -47,7 +47,7 @@ dependencies:
 ### Beispiel
 ![](http://varianceexplained.org/figs/2014-12-15-interpreting-pvalue-histogram/reg_pvalues-1.png)
 
-## 4. Stripchart der top20 differentiell exprimierten Gene.
+## Stripchart der top20 differentiell exprimierten Gene.
 
 ### Tool
 [Seaborn](https://seaborn.pydata.org/generated/seaborn.stripplot.html#seaborn.stripplot)
@@ -55,7 +55,7 @@ dependencies:
 ### Beispiel
 ![](http://www.bioscirep.org/content/ppbioscirep/38/5/BSR20171716/F2.large.jpg?width=800&height=600&carousel=1)
 
-## 5. Volcano-Plot von q-values vs. beta-values.
+## Volcano-Plot von q-values vs. beta-values.
 
 ### Tool
 [Seaborn](https://seaborn.pydata.org/generated/seaborn.scatterplot.html#seaborn.scatterplot)
@@ -63,7 +63,7 @@ dependencies:
 ### Beispiel
 ![](http://4.bp.blogspot.com/-EYZaDwXO8UE/U4ZKg4l72fI/AAAAAAABIO0/BLZk-ZXaFsw/s1600/Rplot.png)
 
-## 5. Principal Component Analysis (PCA) der Samples über den Transkriptexpressionen 
+## Principal Component Analysis (PCA) der Samples über den Transkriptexpressionen 
 
 ### Tool
 [scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html).
@@ -71,13 +71,13 @@ dependencies:
 ### Beispiel
 ![](https://scikit-learn.org/stable/_images/sphx_glr_plot_pca_vs_lda_0011.png)
 
-## 6. t-SNE-Analysis der Samples über den Transcriptexpressionen 
+## t-SNE-Analysis der Samples über den Transcriptexpressionen 
 
 ### Tool
 [scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.manifold.TSNE.html).
 
 
-## 7. Unsupervised clustering und Darstellung als Heatmap 
+## Unsupervised clustering und Darstellung als Heatmap 
 Darstellung von Informationen über Samples und Transcripte/Gene als Heatmap-Annotationen (separate, farbkodierte Spalten oder Zeilen).
 
 ### Tool
@@ -86,7 +86,7 @@ Darstellung von Informationen über Samples und Transcripte/Gene als Heatmap-Ann
 ### Beispiel
 ![](https://els-jbs-prod-cdn.literatumonline.com/cms/attachment/b429cda5-0cf3-4409-8ecc-886902c029c8/gr1.jpg)
 
-## 8. Gene Ontology und Pathway enrichment analysis 
+## Gene Ontology und Pathway enrichment analysis 
 
 ### Tool
 [GAGE](https://bioconductor.org/packages/release/bioc/html/gage.html).
@@ -94,7 +94,7 @@ Darstellung von Informationen über Samples und Transcripte/Gene als Heatmap-Ann
 ### Beispiel
 ![](http://1.bp.blogspot.com/-B2RpdsObR2c/VmHPdH95nrI/AAAAAAACcKI/2LnZWbxPPu0/s1600/hsa04142.pathview.png)
 
-## 9. Fusion gene detection und Visualisierung
+## Fusion gene detection und Visualisierung
 
 ### Tool
 [Pizzly](https://github.com/pmelsted/pizzly).
