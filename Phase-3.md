@@ -9,9 +9,27 @@ Der sample-sheet hat eine Zeile pro Sample, mit den Spalten name, fq1, fq2. Alle
 
 ## 2. Transkriptexpressionen quantifizieren mit Kallisto.
 
+Um kKmpatibilität mit Sleuth herzustellen, sollte folgendes Environment verwendet werden:
+```
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - kallisto =0.44
+  - hdf5 =1.8.17
+```
 
 ## 3. Differentielle Expressionsanalyse mit Sleuth.
 
+Um Kompatibilität mit Kallisto herzustellen, sollte folgendes Environment verwendet werden:
+```
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - r-sleuth =1.30
+  - bioconductor-rhdf5lib =1.2.1
+```
 
 ## 4. Ausgabe der differentiellen Expressionsanalyse als Tabelle.
 
