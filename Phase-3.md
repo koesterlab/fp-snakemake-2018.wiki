@@ -31,6 +31,14 @@ dependencies:
   - bioconductor-rhdf5lib =1.2.1
 ```
 
+## 4. Boxenplots der (normalisierten) Counts aller Samples
+
+### Tool
+[Seaborn](https://seaborn.pydata.org/generated/seaborn.boxenplot.html#seaborn.boxenplot)
+
+### Beispiel
+![](http://genomicsclass.github.io/book/pages/figure/normalization-unnamed-chunk-13.png)
+
 ## 4. p-value Histogramm
 
 ### Tool
