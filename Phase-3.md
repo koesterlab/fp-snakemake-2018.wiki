@@ -37,7 +37,7 @@ dependencies:
 [Seaborn](https://seaborn.pydata.org/generated/seaborn.stripplot.html#seaborn.stripplot)
 
 ### Beispiel
-![](https://seaborn.pydata.org/_images/seaborn-stripplot-5.png)
+![](http://www.bioscirep.org/content/ppbioscirep/38/5/BSR20171716/F2.large.jpg?width=800&height=600&carousel=1)
 
 ## 5. Volcano-Plot von q-values vs. beta-values.
 
