@@ -31,6 +31,14 @@ dependencies:
   - bioconductor-rhdf5lib =1.2.1
 ```
 
+## 4. p-value Histogramm
+
+### Tool
+[Seaborn](https://seaborn.pydata.org/generated/seaborn.distplot.html#seaborn.distplot)
+
+### Beispiel
+![](http://varianceexplained.org/figs/2014-12-15-interpreting-pvalue-histogram/reg_pvalues-1.png)
+
 ## 4. Stripchart der top20 differentiell exprimierten Gene.
 
 ### Tool
