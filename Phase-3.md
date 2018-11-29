@@ -1,19 +1,66 @@
-In Phase 3 soll ein Snakemake-Workflow implementiert werden, der einen gegebenen RNA-seq-Datensatz auf differentiell exprimierte Transkripte untersucht.
+In Phase 3 soll ein Snakemake-Workflow implementiert werden, der einen gegebenen RNA-seq-Datensatz auf differentiell exprimierte Transkripte untersucht. 
 
 # Milestones
-
-1. Einlesen des Sample-Sheets mit Pandas.
-2. Transkriptexpressionen quantifizieren mit Kallisto.
-3. Differentielle Expressionsanalyse mit Sleuth.
-4. Ausgabe der differentiellen Expressionsanalyse als Tabelle.
-5. Volcano-Plot von q-values vs. beta-values.
-5. Principal Component Analysis (PCA) der Samples über den Transkriptexpressionen [[scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html)).
-6. t-SNE-Analysis der Samples über den Transcriptexpressionen [[scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.manifold.TSNE.html)].
-7. Unsupervised clustering und Darstellung als Heatmap [[ComplexHeatmap](https://bioconductor.org/packages/release/bioc/html/ComplexHeatmap.html)]. Darstellung von Informationen über Samples und Transcripte/Gene als Heatmap-Annotationen (separate, farbkodierte Spalten oder Zeilen).
-8. Gene Ontology und Pathway enrichment analysis [[GAGE](https://bioconductor.org/packages/release/bioc/html/gage.html)].
-9. Fusion gene detection [[Pizzly](https://github.com/pmelsted/pizzly)].
-
 Die Liste kann je nach Fortschritt der Gruppen noch erweitert werden.
+
+## 1. Einlesen von Sample-Informationen mit Pandas.
+
+Der sample-sheet hat eine Zeile pro Sample, mit den Spalten name, fq1, fq2. Alle weiteren Spalten beschreiben Variablen für die Differentielle Expressionsanalyse.
+
+## 2. Transkriptexpressionen quantifizieren mit Kallisto.
+
+
+## 3. Differentielle Expressionsanalyse mit Sleuth.
+
+
+## 4. Ausgabe der differentiellen Expressionsanalyse als Tabelle.
+
+
+## 5. Volcano-Plot von q-values vs. beta-values.
+
+### Tool
+[Seaborn](https://seaborn.pydata.org/generated/seaborn.scatterplot.html#seaborn.scatterplot)
+
+### Beispiel
+![](http://4.bp.blogspot.com/-EYZaDwXO8UE/U4ZKg4l72fI/AAAAAAABIO0/BLZk-ZXaFsw/s1600/Rplot.png)
+
+## 5. Principal Component Analysis (PCA) der Samples über den Transkriptexpressionen 
+
+### Tool
+[scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html).
+
+### Beispiel
+![](https://scikit-learn.org/stable/_images/sphx_glr_plot_pca_vs_lda_0011.png)
+
+## 6. t-SNE-Analysis der Samples über den Transcriptexpressionen 
+
+### Tool
+[scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.manifold.TSNE.html).
+
+
+## 7. Unsupervised clustering und Darstellung als Heatmap 
+Darstellung von Informationen über Samples und Transcripte/Gene als Heatmap-Annotationen (separate, farbkodierte Spalten oder Zeilen).
+
+### Tool
+[ComplexHeatmap](https://bioconductor.org/packages/release/bioc/html/ComplexHeatmap.html). 
+
+### Beispiel
+![](https://els-jbs-prod-cdn.literatumonline.com/cms/attachment/b429cda5-0cf3-4409-8ecc-886902c029c8/gr1.jpg)
+
+## 8. Gene Ontology und Pathway enrichment analysis 
+
+### Tool
+[GAGE](https://bioconductor.org/packages/release/bioc/html/gage.html).
+
+### Beispiel
+![](http://1.bp.blogspot.com/-B2RpdsObR2c/VmHPdH95nrI/AAAAAAACcKI/2LnZWbxPPu0/s1600/hsa04142.pathview.png)
+
+## 9. Fusion gene detection und Visualisierung
+
+### Tool
+[Pizzly](https://github.com/pmelsted/pizzly).
+
+
 
 # Bemerkungen
 
