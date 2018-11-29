@@ -1,5 +1,14 @@
 In Phase 3 soll ein Snakemake-Workflow implementiert werden, der einen gegebenen RNA-seq-Datensatz auf differentiell exprimierte Transkripte untersucht. 
 
+# Gruppen
+
+| Gruppe | Mitglieder |
+| ------ | ---------- |
+| 1      | Jana, Antonie, Sophie, Ludmila |
+| 2      | Ole, Dennis, Hatim, Joel |
+| 3      | Matthias, Chralotte, Jin |
+| 4      | Tobias, Timo, Lebatt |
+
 # Milestones
 Die Liste kann je nach Fortschritt der Gruppen noch erweitert werden.
 
