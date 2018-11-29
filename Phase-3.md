@@ -31,8 +31,13 @@ dependencies:
   - bioconductor-rhdf5lib =1.2.1
 ```
 
-## 4. Ausgabe der differentiellen Expressionsanalyse als Tabelle.
+## 4. Stripchart der top20 differentiell exprimierten Gene.
 
+### Tool
+[Seaborn](https://seaborn.pydata.org/generated/seaborn.stripplot.html#seaborn.stripplot)
+
+### Beispiel
+![](https://seaborn.pydata.org/_images/seaborn-stripplot-5.png)
 
 ## 5. Volcano-Plot von q-values vs. beta-values.
 
