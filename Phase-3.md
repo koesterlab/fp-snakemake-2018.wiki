@@ -35,9 +35,12 @@ Um Kompatibilität mit Kallisto herzustellen, sollte folgendes Environment verwe
 channels:
   - conda-forge
   - bioconda
+  - johanneskoester
+  - icm-iconics
 dependencies:
-  - r-sleuth =0.29
-  - bioconductor-rhdf5lib =1.2.1
+  - r-sleuth =0.30
+  - bioconductor-rhdf5lib =1.4
+  - bioconductor-rhdf5 =2.26
 ```
 
 ## Boxenplots der (normalisierten) Counts aller Samples
