@@ -36,7 +36,7 @@ channels:
   - conda-forge
   - bioconda
 dependencies:
-  - r-sleuth =1.29
+  - r-sleuth =0.29
   - bioconductor-rhdf5lib =1.2.1
 ```
 
