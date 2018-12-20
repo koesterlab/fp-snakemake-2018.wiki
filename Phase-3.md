@@ -128,4 +128,6 @@ Es empfiehlt sich möglichst früh Travis CI aufzusetzen. Dazu ist ein kleiner T
 
 # Beispieldaten
 Zusätzlich zu den minimalen Testdaten, sollte der Workflow regelmäßig (aber außerhalb von Travis) auf den echten Beispieldaten aus dem Sleuth-Tutorial ausgeführt werden. Diese finden sich unter `/home/fp5-ws18/data`.
-Dort findet sich ein sample sheet `samples.tsv` welches auf die entsprechenden FASTQ-Dateien verweist. Dieses könnt ihr direkt verwenden, da es absolute Pfade zu den FASTQ-Dateien definiert. Desweiteren gibt es dort bereits einen Kallisto-Index `homo_sapiens_transcriptome.idx` für das gesamte menschliche Transkriptom, den ihr direkt aus eurem Workflow benutzen könnt (er wäre zu groß für eure Home-Verzeichnisse).
+
+* Dort findet sich ein sample sheet `samples.tsv` welches auf die entsprechenden FASTQ-Dateien verweist. Dieses könnt ihr direkt verwenden, da es absolute Pfade zu den FASTQ-Dateien definiert. 
+* Des weiteren gibt es dort bereits einen Kallisto-Index `homo_sapiens_transcriptome.idx` für das gesamte menschliche Transkriptom, den ihr direkt aus eurem Workflow benutzen könnt (er wäre zu groß für eure Home-Verzeichnisse).
