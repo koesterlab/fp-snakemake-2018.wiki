@@ -60,10 +60,14 @@ dependencies:
 
 ## Stripchart der top20 differentiell exprimierten Gene.
 
+Die x-Achse stellt die Expression da. Jede Zeile auf der y-Achse entspricht einem Transcript. Jeder Punkt repräsentiert ein Sample. Die Punkte sollten nach Condition unterscheidbar sein (Marker-Style oder Farbe).
+
 ### Tool
 [Seaborn](https://seaborn.pydata.org/generated/seaborn.stripplot.html#seaborn.stripplot)
 
 ### Beispiel
+Vorsicht der unten stehende Plot zeigt zwar ein Stripchart, aber nicht zu differentiellen Transcriptexpressionen. Deswegen brauchen die Achsenbeschriftungen nicht beachtet werden.
+
 ![](http://www.bioscirep.org/content/ppbioscirep/38/5/BSR20171716/F2.large.jpg?width=800&height=600&carousel=1)
 
 ## Volcano-Plot von q-values vs. beta-values.
