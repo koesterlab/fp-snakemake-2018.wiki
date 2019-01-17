@@ -21,7 +21,7 @@ Der sample-sheet hat eine Zeile pro Sample, mit den Spalten name, fq1, fq2. Alle
 Um kKmpatibilität mit Sleuth herzustellen, sollte folgendes Environment verwendet werden:
 ```
 channels:
-  - conda-forge
+  - conda-forge/label/cf201901
   - bioconda
 dependencies:
   - kallisto =0.44
@@ -33,7 +33,7 @@ dependencies:
 Um Kompatibilität mit Kallisto herzustellen, sollte folgendes Environment verwendet werden:
 ```
 channels:
-  - conda-forge
+  - conda-forge/label/cf201901
   - icm-iconics
   - bioconda
 dependencies:
