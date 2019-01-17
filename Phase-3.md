@@ -66,9 +66,9 @@ Die x-Achse stellt die Expression da. Jede Zeile auf der y-Achse entspricht eine
 [Seaborn](https://seaborn.pydata.org/generated/seaborn.stripplot.html#seaborn.stripplot)
 
 ### Beispiel
-Vorsicht der unten stehende Plot zeigt zwar ein Stripchart, aber nicht zu differentiellen Transcriptexpressionen. Deswegen brauchen die Achsenbeschriftungen nicht beachtet werden.
+Panel A und B in der Abbildung unten zeigt einen Beispiel-Stripchart. Es reicht zunächst, links nur die Gennamen oder Transcript-IDs anzuzeigen.
 
-![](http://www.bioscirep.org/content/ppbioscirep/38/5/BSR20171716/F2.large.jpg?width=800&height=600&carousel=1)
+![](https://www.ncbi.nlm.nih.gov/corecgi/tileshop/tileshop.fcgi?p=PMC3&id=798109&s=22&r=2&c=3)
 
 ## Volcano-Plot von q-values vs. beta-values.
 
