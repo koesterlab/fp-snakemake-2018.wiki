@@ -66,8 +66,7 @@ Die x-Achse stellt die Expression da. Jede Zeile auf der y-Achse entspricht eine
 [Seaborn](https://seaborn.pydata.org/generated/seaborn.stripplot.html#seaborn.stripplot)
 
 ### Beispiel
-Panel A und B in der unten verlinkten Abbildung zeigt einen Beispiel-Stripchart. Es reicht zunächst, links nur die Gennamen oder Transcript-IDs anzuzeigen:
-https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2943620/figure/F2/
+Siehe hier: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2943620/figure/F2/. Panel A und B in der verlinkten Abbildung zeigt einen Beispiel-Stripchart. Es reicht zunächst, links nur die Gennamen oder Transcript-IDs anzuzeigen.
 
 ## Volcano-Plot von q-values vs. beta-values.
 
